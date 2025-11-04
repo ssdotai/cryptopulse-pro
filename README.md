@@ -1,27 +1,74 @@
-# Cryptocurrency
+# CryptoPulse Pro
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.1.
+CryptoPulse Pro is a modern cryptocurrency market dashboard built with Angular 17, delivering a fast and responsive experience for tracking digital assets. It combines real-time market data, interactive historical charts, and powerful search capabilities into a clean single-page application optimized with server-side rendering.
 
-## Development server
+## Overview
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+This project provides a polished single-page experience for crypto market monitoring with:
 
-## Code scaffolding
+- A home view showing a curated list of cryptocurrencies
+- Search and filtering support for finding coins quickly
+- Fiat currency selection to view prices in different currencies
+- Interactive historical charts for individual coins
+- A responsive UI powered by PrimeNG and Chart.js
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Product highlights
 
-## Build
+- Track real-time market data for major cryptocurrencies
+- View price changes and percentage movement at a glance
+- Open detailed coin history charts from the main table
+- Switch between fiat currencies such as USD and other supported options
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Tech stack
 
-## Running unit tests
+- Angular 17
+- Angular SSR
+- RxJS
+- Chart.js with chart adapters
+- PrimeNG and PrimeIcons
+- Express for server-side rendering support
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Getting started
 
-## Running end-to-end tests
+### Prerequisites
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Node.js 18 or newer
+- npm
 
-## Further help
+### Install dependencies
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+```
+
+### Run the app locally
+
+```bash
+npm start
+```
+
+The development server will start at http://localhost:4200.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Run tests
+
+```bash
+npm test
+```
+
+## Project structure
+
+- src/app/views/home - main dashboard view
+- src/app/views/chart - coin detail and chart view
+- src/app/shared/components - reusable UI components such as header, table, banner, and charts
+- src/app/service - API and state services
+- src/app/models - app data models
+
+## Notes
+
+This app uses Coinranking and CryptoCompare APIs to fetch cryptocurrency market data and historical chart information.
